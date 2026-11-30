@@ -47,7 +47,7 @@
     "vitest": "5.1.1"
   },
   "dependencies": {
-    "js-crypto-hash": "1.0.7",
+    "js-crypto-hash": "1.0.8",
     "js-crypto-hmac": "1.0.7",
     "js-encoding-utils": "0.7.3"
   }
